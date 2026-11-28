@@ -1,0 +1,15 @@
+{
+  "name": "playfair-server",
+  "version": "1.0.0",
+  "description": "REST API that encrypts and decrypts messages with the Playfair cipher",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
